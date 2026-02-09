@@ -10,3 +10,8 @@ userid de jwt token milega
 
 ["CREATE_PLAYBOOK", "EDIT_PLAYBOOK", "DELETE_PLAYBOOK", "VIEW_PLAYBOOK", "ADD_VERSION", "EDIT_VERSION", "DELETE_VERSION", "VIEW_PLAYBOOK_CONTENT", "ASSIGN_ROLE"]
 ye sari permission hai 
+
+ye docker chalane ke liye 
+
+docker compose down
+docker compose up --build

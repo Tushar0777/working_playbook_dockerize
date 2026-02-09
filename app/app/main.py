@@ -25,3 +25,7 @@ def create_app() -> FastAPI:
 
 
 app = create_app()
+
+# first run docker compose down 
+# then run docker compose up --build
+# hopefully sab badia chalega 
